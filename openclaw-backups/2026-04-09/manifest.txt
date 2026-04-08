@@ -1,0 +1,4 @@
+.git/FETCH_HEAD
+.git/COMMIT_EDITMSG
+.git/index
+... (manifest truncated in commit to keep size small)

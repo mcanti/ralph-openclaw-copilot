@@ -1,0 +1,6 @@
+Backup Timestamp UTC: 2026-04-08T23:07:00Z
+Backup Timestamp Local (Europe/Athens): 2026-04-09_020700
+Workspace path: /home/canti/.openclaw/workspace
+File count: 131426
+Total size bytes: 5139842237
+Note: nightly no-op backup - committing metadata only
